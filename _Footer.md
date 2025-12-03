@@ -1,6 +1,6 @@
 ---
 
-**Packet Sniffer Project** – Machine Learning based phishing website detection.  
+**Packet Sniffer Project** – Unmasking Network Threats, One Packet at a Time.  
 Built with ❤️ by **Mantra Patil**, maintained by **Mantra Patil & CodeM03 under the Shree Organization**.
 
 **Author:** [Mantra Patil](https://www.linkedin.com/in/mantrapatil03) | [GitHub](https://github.com/mantrapatil03) | techmantrapatil@gmail.com  
