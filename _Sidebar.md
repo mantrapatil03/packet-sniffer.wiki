@@ -1,10 +1,10 @@
 # Packet Sniffer Wiki
 - [Home](Home)
 - [Installation](Installation)
-- [Usage Guide](Usage Guide)
-- [Filters & Protocols](Filters & Protocols)
+- [Usage Guide](https://github.com/mantrapatil03/packet-sniffer/wiki/Usage-Guide)
+- [Filters & Protocols](https://github.com/mantrapatil03/packet-sniffer/wiki/Filters-&-Protocols)
 - [Troubleshooting](Troubleshooting)
 - [Limitations & Next Steps](Limitations)
-- [Developer Guide](Developer Guide)
+- [Developer Guide](https://github.com/mantrapatil03/packet-sniffer/wiki/Developer-Guide)
 - [Maintainers](Maintainers)
 - [Contributing](Contributing) 
