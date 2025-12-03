@@ -1,7 +1,10 @@
 # Packet Sniffer Wiki
 - [Home](Home)
 - [Installation](Installation)
+- [Usage Guide](Usage Guide)
+- [Filters & Protocols](Filters & Protocols)
 - [Troubleshooting](Troubleshooting)
-- [Contributing](Contributing)
 - [Limitations & Next Steps](Limitations)
+- [Developer Guide](Developer Guide)
 - [Maintainers](Maintainers)
+- [Contributing](Contributing) 
